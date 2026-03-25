@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Darkest Champions</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #0a0a0f;
+      --surface:   #111118;
+      --border:    #2a2a3a;
+      --gold:      #c9a84c;
+      --gold-dim:  #7a6230;
+      --text:      #ccc8be;
+      --text-dim:  #7a7670;
+      --red:       #8b2020;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Crimson Text', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* subtle noise texture overlay */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 60px 28px 100px;
+    }
+
+    /* ── Header ── */
+    header {
+      text-align: center;
+      margin-bottom: 56px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sigil {
+      display: inline-block;
+      width: 48px;
+      height: 48px;
+      margin-bottom: 20px;
+      opacity: 0.85;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.6rem, 5vw, 2.4rem);
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    /* ── Sections ── */
+    section {
+      margin-bottom: 44px;
+    }
+
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    /* ── Third-party card ── */
+    .provider-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold-dim);
+      padding: 18px 22px;
+      margin: 18px 0;
+    }
+
+    .provider-card strong {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      color: var(--gold);
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    .provider-card a {
+      color: var(--gold-dim);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-all;
+      font-size: 0.9rem;
+    }
+
+    .provider-card a:hover { color: var(--gold); }
+
+    /* ── Info box ── */
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 18px 22px;
+      margin: 18px 0;
+    }
+
+    /* ── Contact ── */
+    .contact {
+      margin-top: 8px;
+      font-style: italic;
+      color: var(--text-dim);
+    }
+
+    /* ── Footer ── */
+    footer {
+      margin-top: 64px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+    }
+
+    /* ── ornament ── */
+    .ornament {
+      text-align: center;
+      color: var(--gold-dim);
+      font-size: 1.2rem;
+      margin: 32px 0;
+      letter-spacing: 0.3em;
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <!-- Sigil SVG -->
+    <svg class="sigil" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="24,4 44,44 4,44" stroke="#c9a84c" stroke-width="1.5" fill="none" opacity="0.7"/>
+      <polygon points="24,14 36,38 12,38" stroke="#c9a84c" stroke-width="1" fill="none" opacity="0.4"/>
+      <circle cx="24" cy="24" r="3" fill="#c9a84c" opacity="0.9"/>
+    </svg>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Darkest Champions &nbsp;·&nbsp; Mobile Game</p>
+  </header>
+
+  <!-- 1. Overview -->
+  <section>
+    <h2>I. Overview</h2>
+    <p>
+      Darkest Champions is a mobile game developed for Android. The game runs
+      entirely offline and operates no backend servers. No account registration
+      is required. No user data is collected by the developer.
+    </p>
+    <p>
+      This Privacy Policy exists solely because the game displays advertisements
+      through a third-party ad network. That network may collect certain
+      device-level data as described below.
+    </p>
+  </section>
+
+  <div class="ornament">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+  <!-- 2. Data collected by developer -->
+  <section>
+    <h2>II. Data Collected by the Developer</h2>
+    <p>
+      <strong>None.</strong> The developer does not collect, store, or transmit
+      any personal data. There is no analytics integration, no crash reporting
+      service, and no backend of any kind.
+    </p>
+  </section>
+
+  <!-- 3. Advertising -->
+  <section>
+    <h2>III. Advertising &amp; Third-Party SDKs</h2>
+    <p>
+      Darkest Champions displays video and banner advertisements via
+      <strong>Unity LevelPlay</strong> (formerly ironSource), a mediation
+      platform operated by Unity Technologies / ironSource Mobile Ltd., Israel.
+    </p>
+    <p>
+      In order to serve ads, Unity LevelPlay and its partner ad networks may
+      automatically collect the following data from your device:
+    </p>
+    <div class="info-box">
+      <p>· Android Advertising ID (AAID)</p>
+      <p>· IP address</p>
+      <p>· Device model, OS version, screen resolution</p>
+      <p>· App version and session data</p>
+      <p>· General location (country / region, derived from IP)</p>
+    </div>
+    <p>
+      This data is used for ad delivery, frequency capping, fraud prevention,
+      and — where you have given consent — for interest-based advertising.
+    </p>
+    <p>
+      The developer has no access to this data. It is processed exclusively by
+      Unity / ironSource and their partner networks under their own privacy
+      policies.
+    </p>
+
+    <div class="provider-card">
+      <strong>Unity LevelPlay · ironSource Mobile Ltd.</strong>
+      End-User Privacy Policy (covers Unity LevelPlay &amp; ironSource):
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">
+        unity.com/legal/game-player-and-app-user-privacy-policy
+      </a>
+    </div>
+  </section>
+
+  <div class="ornament">✦ &nbsp; ✦ &nbsp; ✦</div>
+
+  <!-- 4. Consent -->
+  <section>
+    <h2>IV. Consent</h2>
+    <p>
+      When you first launch Darkest Champions, you will be asked whether you wish
+      to allow personalised advertising. This dialog is shown to all users
+      regardless of location.
+    </p>
+    <p>
+      If you decline, only contextual (non-personalised) ads will be shown.
+      No additional data is collected in this case beyond what is strictly
+      necessary for ad delivery (e.g. frequency capping, fraud prevention).
+    </p>
+    <p>
+      You can change your choice at any time in the in-game Settings menu.
+    </p>
+  </section>
+
+  <!-- 5. Your rights -->
+  <section>
+    <h2>V. Your Rights &amp; Opt-Out</h2>
+    <p>
+      You can withdraw consent for personalised advertising at any time via
+      the <strong>Settings menu</strong> inside the game. Toggling personalised
+      ads off will immediately pass a no-consent signal to Unity LevelPlay and
+      its partner networks — only contextual ads will be shown from that point.
+    </p>
+    <p>
+      For requests relating to data already processed by ironSource / Unity
+      (access, rectification, deletion), please contact them directly via the
+      link in Section III above.
+    </p>
+  </section>
+
+
+
+  <!-- 6. Changes -->
+  <section>
+    <h2>VI. Changes to This Policy</h2>
+    <p>
+      This policy may be updated if the game's functionality or integrated
+      third-party services change. The current version is always available at
+      this URL. Continued use of the game after changes constitutes acceptance
+      of the updated policy.
+    </p>
+    <p>
+      <strong>Last updated:</strong> March 2026
+    </p>
+  </section>
+
+  <!-- 7. Contact -->
+  <section>
+    <h2>VII. Contact</h2>
+    <p>
+      For any privacy-related questions, please contact the developer:
+    </p>
+    <p class="contact">
+      contact.darkest@proton.me
+    </p>
+  </section>
+
+  <footer>
+    Darkest Champions &nbsp;·&nbsp; Privacy Policy &nbsp;·&nbsp; © 2026
+  </footer>
+
+</div>
+</body>
+</html>
